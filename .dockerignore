@@ -1,0 +1,11 @@
+.git
+.idea
+.mvn
+doc
+target
+*.md
+*.http
+.gitignore
+.gitattributes
+docker-compose.yml
+Dockerfile
