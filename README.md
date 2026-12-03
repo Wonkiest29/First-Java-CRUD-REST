@@ -124,8 +124,3 @@ Screenshots are stored in the [`doc`](doc) directory.
 | ![PUT](doc/08-put-update-customer-200.png) | `PUT /api/customers/1` – 200 OK |
 | ![DELETE](doc/09-delete-customer-204.png) | `DELETE /api/customers/2` – 204 No Content |
 | ![404](doc/10-error-customer-not-found-404.png) | `GET /api/customers/999` – 404 Not Found (error response) |
-
-## Team collaboration (Pull Requests)
-
-- Pull Request from my partner merged into this repository: TODO
-- Pull Request I created in my partner's repository: TODO
