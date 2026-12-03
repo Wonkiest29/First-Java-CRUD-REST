@@ -3,7 +3,10 @@
 Spring Boot CRUD application for managing customers, with a REST API and a simple web interface that work on the same data.
 
 - **Student ID:** 73705
+- **Repository:** https://github.com/Wonkiest29/First-Java-CRUD-REST
+- **Partner:** 71536 - https://github.com/Vladyslav-Khoroshun-71536/First-Java-CRUD-REST
 - **Technologies:** Java 21, Spring Boot 4, Spring Web MVC, Spring Data JPA, Bean Validation, H2 database, Swagger UI (springdoc)
+
 
 ## Running the application
 
