@@ -28,9 +28,12 @@ After start:
 
 | Address | Description |
 |---|---|
+| [https://jajakoob.coffeedev.dev/](https://jajakoob.coffeedev.dev/) | Web interface (deployed) |
 | http://localhost:8080/ | Web interface |
 | http://localhost:8080/swagger-ui.html | Swagger UI |
 | http://localhost:8080/h2-console | H2 console (JDBC URL: `jdbc:h2:mem:customersdb`, user: `sa`, no password) |
+
+- Deployed application: https://jajakoob.coffeedev.dev/
 
 The application uses an in-memory H2 database. Three sample customers are loaded from `data.sql` on every start.
 
